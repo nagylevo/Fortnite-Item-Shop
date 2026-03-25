@@ -1,0 +1,193 @@
+@font-face {
+    font-family: 'Fortnite';
+    src: url('fortnite.otf') format('opentype');
+}
+
+body {
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    font-family: 'Fortnite', sans-serif;
+    color: white;
+}
+
+
+#shop {
+    width: 980pt;
+    height: auto;
+    float: right;
+    margin-top: -480pt;
+    margin-right: 170pt;
+    padding: 10pt;
+    background-color: rgb(17, 145, 208);
+    border-radius: 5pt;
+    box-shadow: 0 0 100pt 0 rgb(10, 88, 128);
+}
+
+
+.BundleImg {
+    width: 130pt;
+    height: auto;
+    margin-bottom: -20pt;
+    border-bottom: solid 0.01pt white;
+}
+
+h1 {
+    font-size: 30pt;
+    margin-top: 3pt;
+    margin-bottom: 3pt;
+}
+
+.DrumImg,
+.BassImg,
+.OutfitImg,
+.WrapImg,
+.BackblingImg,
+.EmoteImg,
+.PickaxeImg,
+.GliderImg,
+.ShoesImg,
+.WheelsImg,
+.BoostersImg,
+.MicrophoneImg,
+.GuitarImg,
+.KeyboardImg {
+    width: 130pt;
+    height: auto;
+    float: left;
+    border-bottom: solid 0.01pt white;
+    display: block;
+}
+
+#BundlesDiv {
+    float: left;
+    height: 157pt;
+    margin-bottom: 10pt;
+    margin-right: 5pt;
+    border-radius: 3pt;
+    box-shadow: 0 0 1pt 0 black;
+    box-shadow: inset 0 0 6pt 0 black;
+}
+
+#OutfitDiv,
+#WrapDiv,
+#BackblingDiv,
+#EmoteDiv,
+#PickaxeDiv,
+#GliderDiv,
+#ShoesDiv,
+#WheelsDiv,
+#BoostersDiv,
+#MicrophoneDiv,
+#GuitarDiv,
+#KeyboardDiv,
+#BassDiv,
+#DrumDiv {
+    float: left;
+    margin: auto;
+    margin-bottom: 10pt;
+    margin-right: 5pt;
+    width: 130pt;
+    margin-left: 5pt;
+    height: 155pt;
+    border-radius: 3pt;
+    box-shadow: 0 0 1pt 0 black;
+    box-shadow: inset 0 0 6pt 0 black;
+}
+
+#LargestJamTracksDiv,
+#LargestBundlesDiv,
+#LargestOutfitsDiv,
+#LargestWrapsDiv,
+#LargestBackblingsDiv,
+#LargestEmotesDiv,
+#LargestPickaxesDiv,
+#LargestGlidersDiv,
+#LargestShoesDiv,
+#LargestWheelsDiv,
+#LargestBoostersDiv,
+#LargestMicrophonesDiv,
+#LargestGuitarsDiv,
+#LargestKeyboardsDiv,
+#LargestBassesDiv,
+#LargestDrumsDiv {
+    display: block;
+    clear: both;
+}
+
+#checkBoxes {
+
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-size: 20pt;
+    margin-left: 60pt;
+    margin-top: 130pt;
+    margin-bottom: 50pt;
+    margin-right: 0pt;
+    width: 128pt;
+}
+
+input[type="checkbox"] {
+    margin: 5pt;
+    height: 17pt;
+    width: 20pt;
+}
+
+.priceLabel {
+    text-align: right;
+    font-size: 20pt;
+    height: 20pt;
+    padding-right: 5pt;
+    position: relative;
+}
+
+.vbuckImage {
+    width: 20pt;
+    height: 20pt;
+    margin-bottom: -3pt;
+}
+
+#JamTrackDiv {
+    flex-direction: column;
+    width: 140pt;
+    height: 148pt;
+    float: left;
+    text-align: center;
+    margin-right: 5pt;
+    margin-left: 5pt;
+    margin-bottom: 5pt;
+    border: white outset 0.01pt;
+    border-radius: 5pt;
+}
+
+.JamTrackImg {
+    width: 120pt;
+    height: auto;
+    margin-bottom: -23pt;
+    margin-top: 2pt;
+}
+
+h2 {
+    text-align: center;
+    font-size: 100pt;
+    margin-bottom: -20pt;
+    margin-top: 20pt;
+}
+
+#time {
+    text-align: center;
+    font-size: 25pt;
+    margin-bottom: -150pt;
+}
+
+.nameLabel {
+    position: absolute;
+    color: white;
+    font-size: 15pt;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.7), 0 0 20px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.8);
+    padding-left: 5pt;
+    text-align: left;
+}
